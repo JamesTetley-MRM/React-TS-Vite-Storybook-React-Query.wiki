@@ -38,7 +38,7 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 
 ## Setup
 
-1. `git clone git@github.com:tetloose/tetloose-react-ts-vite-storybook.git`
+1. `git clone git@github.com:JamesTetley-MRM/React-TS-Vite-Storybook-React-Query.git`
 2. `cmd shift p recommended` install recommended plugins
 3. `yarn setup`
 
